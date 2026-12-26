@@ -6,6 +6,12 @@ done by [OpenStint](https://github.com/zsellera/openstint) with an RTL-SDR;
 this repo is the app around it: live timing, heats and qualifying, racer
 check-in and a desk kiosk, transponder learning, and sync with RC Race HQ.
 
+> **This is a source snapshot from November 14, 2026.** The image the installer
+> puts on a Pi is newer and has features that aren't in this code, such as MyLaps
+> RC4 decoders, the TV board, walk-ins and standalone licenses. For how the
+> current version works, read the
+> [lap counter docs](https://www.rcracehq.com/docs/lap-counter).
+
 **Needs an RC Race HQ club for the connected parts.** The Pi times races on
 its own. Event download, result uploads, check-in from registrations and the
 shared transponder library work once the Pi is paired to a club
